@@ -1,0 +1,42 @@
+body {
+    background-color: lightblue;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.calculator {
+    background-color: indigo;
+    width: 335px;
+    padding: 20px;
+    margin-top: 50px;
+}
+#display {
+    width: 95%;
+    height: 80px;
+    margin-bottom: 15px;
+    font-size: 35px;
+    color:black
+}
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+}
+button {
+    width: 65px;
+    height: 50px;
+    background-color: linen;
+    border: none;
+    font-size: 18px;
+}
+button:hover {
+    background-color: gainsboro;
+}
+.equal {
+    background-color: rgb(210, 210, 245);
+}
+.equal:hover {
+    background-color: gainsboro;
+}
